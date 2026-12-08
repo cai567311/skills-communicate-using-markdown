@@ -1,26 +1,26 @@
-# Daily Learning
+#每日学习
 
-## Morning Planning
+## 晨间计划
 
-- [ ] Check out the [github blog](https://github.blog/) for topic ideas.
-- [ ] Learn about [GitHub Pages](https://skills.github.com/#first-day-on-github).
-- [ ] Convert my first blog post into an actual webpage.
+- [ ] 查看 [github 博客](https://github.blog/) 以获取主题创意。
+- [ ]了解 [GitHub Pages](https://skills.github.com/#first-day-on-github).
+- [ ] 将我的第一篇博客文章转换为实际的网页。
 
-## Review
+## 评论
 
 ##无序列表
 
-- Item 1
-- Item 2
-- Item 3
+- 项目 1
+- 项目 2
+- 项目 3
 
 ##有序列表
 
-1. Step 1
-1. Step 2
-1. Step 3
+1. 步骤 1
+1. 步骤 2
+1. 步骤 3
 
 ##任务列表
 
-- [x] This task is complete
-- [ ] This task is not complete
+- [x] 此任务已完成
+- [ ] 此任务尚未完成
